@@ -13,4 +13,7 @@
 | **Fonctionnalités bonus** | - Ajouter des restaurants aux favoris.<br>- Classer les restaurants selon leur note.<br>- Ajouter une fourchette de prix (€, €€, €€€). |
 | **Écrans (1 phrase par écran)** | **1. MainActivity :** écran principal affichant la liste des restaurants avec leur nom, leur catégorie et leur statut.<br><br>**2. DetailActivity :** écran affichant les informations détaillées du restaurant sélectionné (adresse, type de cuisine, description et note personnelle).<br><br>**3. AjoutActivity :** écran contenant un formulaire permettant d'ajouter un restaurant à la liste. |
 | **Données manipulées** | Un restaurant contient : un nom, une adresse, un type de cuisine, une description, une fourchette de prix, un statut (« À tester » ou « Déjà testé ») et éventuellement une note personnelle. |
+
+
+test
 | **Données sauvegardées (SharedPreferences)** | Le dernier filtre sélectionné (« Tous », « À tester » ou « Déjà testés ») est sauvegardé afin d'être conservé lorsque l'utilisateur ferme et relance l'application. |
